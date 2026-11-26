@@ -1,0 +1,2 @@
+10 vertices 12 exact facets 31 exact obstructions; covers [(5, 6, 7, 9), (5, 6, 7, 8), (3, 4), (1, 2), (0,)]
+20 vertices 34 exact facets 40 exact obstructions; covers [(5, 6, 7, 8, 9), (3, 4), (1, 2), (0,), (15, 16, 17, 18, 19), (13, 14), (11, 12), (10,)]
